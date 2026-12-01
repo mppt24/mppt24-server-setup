@@ -29,6 +29,13 @@ bash scripts/update.sh
 
 </details>
 
+## Referência para Ubuntu Server
+
+Para administrar pacotes num Ubuntu Server, consulta a documentação da Canonical sobre o APT, os repositórios e as atualizações. Os dois esboços MPPT24 ainda não aplicam essas operações. Uma futura rotina operacional deverá documentar a versão de Ubuntu suportada, as alterações que executa e o resultado obtido no ambiente de teste.
+
+- [Gestão de software no Ubuntu Server](https://ubuntu.com/server/docs/how-to/software/)
+- [Instalar e gerir pacotes com APT](https://ubuntu.com/server/docs/package-management/)
+
 ## Licença
 
 [MIT](LICENSE).
