@@ -2,7 +2,7 @@
 
 Módulo do [MPPT24OS](https://github.com/mppt24/MPPT24OS) para reunir rotinas de configuração e atualização de um servidor Linux.
 
-Se queres conhecer o servidor em funcionamento, abre o [infográfico do ESCUDO](https://github.com/mppt24/MPPT24OS#mppt24-escudo).
+Para perceber como se monitoriza e recupera um sistema, abre o [exemplo ilustrado do ESCUDO](https://github.com/mppt24/MPPT24OS#mppt24-escudo).
 
 [Infográfico e guia do módulo](GUIA.md)
 
