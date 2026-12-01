@@ -1,5 +1,7 @@
 # Guia de Configuração do servidor
 
+[Arquivo visual com legendas](docs/arquivo-visual.md)
+
 **Estado:** Em evolução.
 
 Esboços de configuração e atualização para Linux.
